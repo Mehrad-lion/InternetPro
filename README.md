@@ -1,4 +1,1 @@
-Hello
-سلام
-برای اتصال باید بری تو این فایل که اسمش Internet Connecting in Iran و دستورات ر ا از انجا انجام دهی 
-ممنون که تا اینجا اومدی
+Go to internet connecting in iran then follow the instructions...
